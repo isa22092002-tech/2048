@@ -24,12 +24,10 @@ jobs:
           gradle-version: '8.9'
 
       
-  run: |
-    yes | /usr/local/lib/android/sdk/cmdline-tools/latest/bin/sdkmanager --licenses
-    /usr/local/lib/android/sdk/cmdline-tools/latest/bin/sdkmanager "platforms;android-35" "build-tools;35.0.0"
-
-      - name: Install Android SDK
-        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+          - name: Install Android SDK
+          run: |
+            yes | sdkmanager --licenses
+            sdkmanager "platforms;android-35" "build-tools;35.0.0"
 
       - name: Extract project
         run: unzip project.zip
