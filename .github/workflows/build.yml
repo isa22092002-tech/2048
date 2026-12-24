@@ -34,7 +34,7 @@ jobs:
           sdkmanager "build-tools;35.0.0"
 
       - name: Extract project
-        run: unzip project.zip
+        run: unzip 2048_Android_Project.zip
 
       - name: Build APK
         run: gradle -p 2048_Android_Project assembleDebug
